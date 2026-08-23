@@ -1,0 +1,9 @@
+scope,disease,metric,value,model,status
+single_label,Stroke,roc_auc,0.85,Logistic Regression,reported_in_paper_not_revalidated
+single_label,HeartDisease,roc_auc,0.94,SVM-RBF or Voting,reported_in_paper_not_revalidated
+single_label,Cirrhosis cohort outcome,roc_auc,0.91,Gradient Boosting,reported_in_paper_not_revalidated
+multilabel,HeartDisease,f1,0.95,Multilabel prototype,reported_in_paper_methodologically_limited
+multilabel,Stroke,f1,0.94,Multilabel prototype,reported_in_paper_methodologically_limited
+multilabel,Cirrhosis,f1,0.74,Multilabel prototype,reported_in_paper_methodologically_limited
+multilabel,Macro average,f1,0.88,Multilabel prototype,reported_in_paper_methodologically_limited
+multilabel,Overall,hamming_loss,0.07,Multilabel prototype,reported_in_paper_methodologically_limited

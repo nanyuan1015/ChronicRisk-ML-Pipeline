@@ -1,0 +1,4 @@
+run_date,split,disease,model,roc_auc,accuracy,balanced_accuracy,precision,recall_sensitivity,specificity,f1,test_samples
+2026-08-23,stratified_holdout_80_20,Stroke,Logistic,0.843663,0.745597,0.771399,0.137931,0.800000,0.742798,0.235294,1022
+2026-08-23,stratified_holdout_80_20,Heart disease,KNN,0.950263,0.913043,0.910808,0.913462,0.931373,0.890244,0.922330,184
+2026-08-23,stratified_holdout_80_20,Cirrhosis cohort death outcome,Logistic,0.930889,0.880952,0.873798,0.843750,0.843750,0.903846,0.843750,84

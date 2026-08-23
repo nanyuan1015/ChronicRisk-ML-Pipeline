@@ -1,0 +1,12 @@
+Reproduced on: 2026-08-23
+Python: 3.11.9
+numpy: 2.4.6
+pandas: 2.3.3
+scikit-learn: 1.9.0
+imbalanced-learn: 0.14.2
+matplotlib: 3.11.1
+seaborn: 0.13.2
+scipy: 1.17.1
+
+Random state: 42
+Split: stratified 80/20 holdout for each single-label task

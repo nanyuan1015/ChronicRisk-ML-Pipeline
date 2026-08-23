@@ -1,0 +1,67 @@
+disease,feature,importance
+Stroke,age,0.31536925670900834
+Stroke,avg_glucose_level,0.1167669513958127
+Stroke,bmi,0.10894386613039053
+Stroke,ever_married_Yes,0.04896270186732544
+Stroke,ever_married_No,0.047786596013769736
+Stroke,smoking_status_never smoked,0.03740919842796313
+Stroke,smoking_status_formerly smoked,0.03673763535184876
+Stroke,work_type_Private,0.03431960306282513
+Stroke,work_type_Self-employed,0.03180758532613123
+Stroke,Residence_type_Rural,0.02610201012590538
+Stroke,Residence_type_Urban,0.02587559648320646
+Stroke,smoking_status_Unknown,0.0258573693390561
+Stroke,gender_Female,0.024520957425263504
+Stroke,gender_Male,0.02425875525758146
+Stroke,work_type_Govt_job,0.023834306861339753
+Stroke,smoking_status_smokes,0.022783510415526845
+Stroke,hypertension,0.022522692787673108
+Stroke,heart_disease,0.015940880511554466
+Stroke,work_type_children,0.010173944506839248
+Stroke,work_type_Never_worked,2.6581962369372074e-05
+Stroke,gender_Other,3.860924881697876e-11
+Heart disease,ST_Slope_Up,0.15314576219110015
+Heart disease,ST_Slope_Flat,0.10793964694498123
+Heart disease,Cholesterol,0.0949442058854039
+Heart disease,Oldpeak,0.089955705677624
+Heart disease,MaxHR,0.08800967820036142
+Heart disease,ChestPainType_ASY,0.07561106768992816
+Heart disease,Age,0.06529773457679326
+Heart disease,ExerciseAngina_Y,0.06423339428513442
+Heart disease,RestingBP,0.06355913992899784
+Heart disease,ExerciseAngina_N,0.057262720760941195
+Heart disease,Sex_F,0.02257149333838879
+Heart disease,Sex_M,0.019863440989062658
+Heart disease,FastingBS,0.01964281461077338
+Heart disease,ChestPainType_ATA,0.01613949446466888
+Heart disease,RestingECG_LVH,0.013531073153876359
+Heart disease,ChestPainType_NAP,0.01341659667917947
+Heart disease,RestingECG_Normal,0.011012231630105365
+Heart disease,ST_Slope_Down,0.008922849424663195
+Heart disease,RestingECG_ST,0.008738032262634065
+Heart disease,ChestPainType_TA,0.006202917305382327
+Cirrhosis cohort death outcome,Bilirubin,0.14785705749644165
+Cirrhosis cohort death outcome,N_Days,0.14762240124249415
+Cirrhosis cohort death outcome,Prothrombin,0.09393178134474237
+Cirrhosis cohort death outcome,Age,0.08592061120470543
+Cirrhosis cohort death outcome,Copper,0.06067480902746657
+Cirrhosis cohort death outcome,Albumin,0.05901429254159993
+Cirrhosis cohort death outcome,Alk_Phos,0.05594983585520759
+Cirrhosis cohort death outcome,SGOT,0.049329680805881855
+Cirrhosis cohort death outcome,Platelets,0.048059692327046245
+Cirrhosis cohort death outcome,Stage,0.04740575389052511
+Cirrhosis cohort death outcome,Cholesterol,0.04666643707350036
+Cirrhosis cohort death outcome,Tryglicerides,0.036719418789337745
+Cirrhosis cohort death outcome,Hepatomegaly_N,0.018120209712433995
+Cirrhosis cohort death outcome,Hepatomegaly_Y,0.01796193911656442
+Cirrhosis cohort death outcome,Edema_N,0.015087097452961863
+Cirrhosis cohort death outcome,Sex_F,0.009426448770542975
+Cirrhosis cohort death outcome,Sex_M,0.009297130022147007
+Cirrhosis cohort death outcome,Drug_D-penicillamine,0.0075585214724921655
+Cirrhosis cohort death outcome,Spiders_N,0.007447753846970678
+Cirrhosis cohort death outcome,Drug_Placebo,0.006899959924387304
+Cirrhosis cohort death outcome,Ascites_Y,0.006753069120565523
+Cirrhosis cohort death outcome,Spiders_Y,0.006513276753991168
+Cirrhosis cohort death outcome,Edema_S,0.006231968101960019
+Cirrhosis cohort death outcome,Ascites_N,0.006095669734578005
+Cirrhosis cohort death outcome,Edema_Y,0.0034551843714559403
