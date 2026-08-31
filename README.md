@@ -4,8 +4,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Research Code](https://img.shields.io/badge/use-research%20only-brown)](docs/MODEL_CARD.md)
 
-> 🏆 2025 第十五届亚太地区大学生数学建模竞赛（APMCM）B 题一等奖  
-> 参赛编号：`apmcm25201637`
 
 本项目围绕中风、心脏病与肝硬化队列，整理出一条从数据清洗、探索性分析、Spearman 秩相关、类别不平衡处理、12 个候选分类器对比，到患者级多标签建模的完整研究流程。仓库由参赛论文及原始分析脚本重构而成，重点改善了路径可移植性、训练/测试隔离、结果落盘与方法边界说明。
 
