@@ -3,7 +3,7 @@
 > 面向中风、心脏病与肝硬化队列结局的可复现统计分析与机器学习工程项目
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Repository checks](https://github.com/nanyuan1015/APMCM2025-Chronic-Disease-Prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/nanyuan1015/APMCM2025-Chronic-Disease-Prediction/actions/workflows/ci.yml)
+[![Repository checks](https://github.com/nanyuan1015/ChronicRisk-ML-Pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/nanyuan1015/ChronicRisk-ML-Pipeline/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Research Code](https://img.shields.io/badge/use-research%20only-brown)](docs/MODEL_CARD.md)
 
@@ -163,7 +163,7 @@ python src/06_multilabel_visualization.py
 ## 项目结构
 
 ```text
-APMCM2025-Chronic-Disease-Prediction/
+ChronicRisk-ML-Pipeline/
 ├── .github/workflows/ci.yml       # 自动仓库校验
 ├── data/
 │   ├── raw/                       # 三个独立公开队列
